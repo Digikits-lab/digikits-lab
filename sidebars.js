@@ -14,6 +14,7 @@ const sidebars = {
       items: [
         'esp32/intro',
         'esp32/devkit',
+        'esp32/devkit-usb-c',
         {
           type: 'category',
           label: 'Exemplos',
